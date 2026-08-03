@@ -1,0 +1,4 @@
+<ProxyEndpoint name="default">
+    <HTTPProxyConnection><BasePath>/partner-demo</BasePath></HTTPProxyConnection>
+    <RouteRule name="noroute"/>
+</ProxyEndpoint>

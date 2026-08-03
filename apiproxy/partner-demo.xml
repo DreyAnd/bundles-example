@@ -1,0 +1,4 @@
+<APIProxy revision="1" name="partner-demo">
+    <DisplayName>partner-demo</DisplayName>
+    <ProxyEndpoints><ProxyEndpoint>default</ProxyEndpoint></ProxyEndpoints>
+</APIProxy>
